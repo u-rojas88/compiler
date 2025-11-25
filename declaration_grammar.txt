@@ -1,0 +1,5 @@
+S -> D
+D -> T I M
+T -> n | f | b | s
+M -> , I M | e
+I -> i

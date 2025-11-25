@@ -1,0 +1,4 @@
+S -> A  |  D | f C t S l S n | w C o S h | b S M d
+M -> ; S M | e
+C -> E R E | E
+R -> < | <= | == | <> | >= | >
